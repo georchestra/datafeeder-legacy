@@ -1,4 +1,4 @@
-FROM openjdk:11.0.11-jre
+FROM openjdk:11.0.16-jre
 
 # run as an unpriviledged OS user
 RUN groupadd -r -g 630 geo && \
